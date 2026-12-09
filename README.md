@@ -1,4 +1,19 @@
-Hi, I'm Sahreen! 👋
+
+# Hi, I'm Sahreen! 👋
+
+I'm a Data Scientist passionate about AI and all things data.
+
+I enjoy building intelligent systems, experimenting with new technologies and occasionally combining my love for cinema with code.
+
+🎓 MSc Data Science — University of Glasgow  
+☁️ Microsoft Certified Azure Data Scientist Associate  
+🤖 Exploring Generative AI, Agentic Systems & Data Engineering  
+🎬 Film enthusiast and occasional developer of cinema-inspired applications  
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-EDE9FE?style=flat-square&logo=github&logoColor=6D28D9)](https://sahreen-sajjad.github.io/portfolio/)
+[![Email](https://img.shields.io/badge/Email-FCE7F3?style=flat-square&logo=gmail&logoColor=9D174D)](mailto:sahreen.sajjad@gmail.com)
+
+---
 
 ## Tech Stack
 
